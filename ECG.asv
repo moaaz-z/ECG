@@ -1,0 +1,5 @@
+fs=360;
+fid = fopen('100.dat','rb');%%raw binary file so we need to decode it 
+%Each heartbeat sample is a number up to 12 bits, but the computer reads in bytes of 8 bits. So the number doesn't fit in one byte and gets split into two pieces.
+
+
